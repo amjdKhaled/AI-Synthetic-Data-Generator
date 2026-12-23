@@ -8,6 +8,9 @@ employee datasets using Large Language Models (LLMs).
 This project simplifies the creation of fictional employee
 datasets for software testing, prototyping, and data analysis
 without requiring real employee information.
+<img width="1665" height="898" alt="image" src="https://github.com/user-attachments/assets/fd284eb4-ead7-4030-b164-c462882fabe1" />
+
+
 
 ## Features
 
